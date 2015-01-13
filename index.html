@@ -492,9 +492,13 @@
 	//now clear, we reset if/when sort button clicked.
 	sortObject = null;
 	
-	//define PHP relay info if using
+	//set relay to null if hosting everything on your FMS and using XML directly
 	//var relay = null;
+	
+	//define PHP relay info if using
+	//Test server with Events and Contacts on Foxtail Tech server.
 	var relay = {"php":"fmxjRelay.php","server":"sc-fms13-fms.fmsdb.com","protocol":"https","port":"443"};
+	
 	
 	//buttons
 	var e = "";
